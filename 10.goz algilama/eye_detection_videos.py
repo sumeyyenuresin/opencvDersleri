@@ -31,7 +31,7 @@ while 1:
 
     # bu koordinatlara dikdörtgen çizelim.
     for (ex,ey,ew,eh) in eyes:
-		cv2.rectangle(roi_frame,(ex,ey),(ex+ew,ey+eh),(0,0,255),2)
+        cv2.rectangle(roi_frame,(ex,ey),(ex+ew,ey+eh),(0,0,255),2)
          
     # 8. İşlediğimiz kareleri görelim.
     cv2.imshow('video',frame)
