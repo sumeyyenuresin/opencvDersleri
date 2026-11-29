@@ -9,6 +9,7 @@ Temel resim/video işlemlerinden başlayıp yüz, göz, araç ve plaka algılama
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C)
+[![syntax check](https://github.com/sumeyyenuresin/opencvDersleri/actions/workflows/syntax.yml/badge.svg)](https://github.com/sumeyyenuresin/opencvDersleri/actions/workflows/syntax.yml)
 
 ## 📚 İçerik
 
